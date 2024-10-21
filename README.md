@@ -12,7 +12,7 @@ All preprocessing of the data was done using Agisoft Metashape Professional. The
 - Creating the DEM (Digital Elevation Model)
 - Producing the multispectral orthophotomosaic
 
-This Python script utilizes the GDAL library to process and visualize multispectral images captured by the Sequoia sensor. The script performs the following tasks:
+The script performs the following tasks:
 
 1.	Image Loading: Opens a specified multispectral TIFF image and retrieves its dimensions and spectral bands.
 2.	Band Selection: Selects a specific spectral band for visualization, normalizes the data to the range [0, 1], and visualizes it using Matplotlib.
