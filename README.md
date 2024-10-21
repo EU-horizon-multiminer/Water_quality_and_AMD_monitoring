@@ -1,4 +1,4 @@
-# Sequoia Multispectral Data Loader
+# Sequoia: Multispectral Data Loader
 
 The file `Sequoia_data_loader.ipynb` serves as a loader code to import and open the multispectral files collected using the Parrot Sequoia multispectral camera.
 
