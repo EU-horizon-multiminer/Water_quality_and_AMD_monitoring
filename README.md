@@ -52,4 +52,57 @@ Dependencies:
 
 Usage: Modify the bip_path and hdr_path variables to point to your hyperspectral data files. Run the script to visualize individual spectral bands and the RGB composite.
 
+# STS-VNIR Spectrometer Preprocessing scripts
+
+## STS-VNIR-Spectrometer: Raw Files Editing for Preprocessing
+
+The `1_OceanOptics_priprava_txt.ipynb` automates the process of editing multiple text files directly downloaded from the STS-Spectrometer within a specified directory. The key features of the script include:
+
+1.	Directory Traversal: Searches a designated folder for all .txt files directly downloaded from the STS-VNIR Spectrometer.
+2.	File Modification: Deletes the last two lines from each text file.
+3.	File Handling: Opens each file in read/write mode, modifies the content, and saves the changes.
+
+Dependencies: This script relies on the built-in os library.
+
+Usage: Set the folder variable to the path of the directory containing your text files. Run the script to edit all .txt files by removing the specified lines.
+
+## STS-VNIR-Spectrometer: Processing and Visualization
+
+The `2_OceanOptics_reflectance4.ipynb` processes and visualizes spectral data from text files. It performs several key operations:
+
+1.	Data Loading: Reads reference and dark current files, as well as multiple sample data files from a specified folder.
+2.	Normalization: For each sample data file, it normalizes the spectral values using the reference and dark current data, saving the results in a new folder.
+3.	Savitzky-Golay Filtering: Applies a Savitzky-Golay filter to smooth the normalized spectral data.
+4.	Results Storage: Saves the filtered data in a separate "SGF" folder for further analysis.
+5.	Visualization: Plots the smoothed spectral data for all samples in a single figure, enabling comparison across different datasets.
+
+Dependencies:
+
+•	NumPy
+•	Matplotlib
+•	SciPy
+
+Usage: Set the sample_data_folder, reference_file, and dark_file variables to the appropriate paths. Run the script to process the spectral data and visualize the results.
+
+## STS-VNIR-Spectrometer: Spectral Data Analysis
+
+The `3_OceanOptics_filter.ipynb` analyzes spectral data from text files, calculates NDVI (Normalized Difference Vegetation Index), and generates visualizations. Key functionalities include:
+
+1.	Data Loading: Reads spectral data files from a specified folder, including results from a Savitzky-Golay filter.
+2.	NDVI Calculation: For each file, it calculates the NDVI using reflectance values at specific wavelengths. Files with NDVI values greater than a threshold (0.2) are moved to a designated folder.
+3.	Data Visualization:
+o	Plots the reflectance spectra of all files, displaying the mean and standard deviation across datasets.
+o	Saves plots of mean curves and standard deviations as images.
+4.	File Management: Organizes output files into separate directories for NDVI calculations, mean curves, and standard deviations.
+
+Dependencies:
+
+•	NumPy
+•	Matplotlib
+•	SciPy
+•	Pandas
+
+Usage: Set the folder_path variable to the path containing your spectral data files. Run the script to perform analysis and visualize results.
+
+
 
