@@ -25,7 +25,7 @@ Dependencies:
 
 Usage: Adjust the tif_path variable to point to your multispectral image file and run the script to visualize individual bands and RGB composites.
 
-# PikaL Hyperspectral Data Loader
+# PikaL: Hyperspectral Data Loader
 
 The file `PikaL_data_loader.ipynb` serves as a loader code to import and open the hyperspectral mosaic collected using the Resonon PikaL hyperspectral camera.
 
