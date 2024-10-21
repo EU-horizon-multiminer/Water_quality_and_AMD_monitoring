@@ -24,3 +24,32 @@ Dependencies:
 •	Matplotlib
 
 Usage: Adjust the tif_path variable to point to your multispectral image file and run the script to visualize individual bands and RGB composites.
+
+# PikaL Hyperspectral Data Loader
+
+The file `PikaL_data_loader` serves as a loader code to import and open the hyperspectral mosaic collected using the Resonon PikaL hyperspectral camera.
+
+The PikaL camera captures data across 150 spectral bands within the spectral range of 380 - 1025 nm.
+
+All preprocessing steps were performed in SpectrononPro, a software developed by the camera's manufacturer. The preprocessing steps include:
+
+- Georectification
+- Mosaic building
+- Radiance to reflectance transformation
+
+The script includes the following functionalities:
+
+1.	File Verification: Checks the existence of the necessary .bip and .hdr files before proceeding.
+2.	Data Loading: Utilizes the .hdr file to load hyperspectral data and retrieves its dimensions and number of spectral bands.
+3.	Band Visualization: Selects and visualizes a specific spectral band, displaying it in grayscale using Matplotlib.
+4.	RGB Composite Creation: Extracts three specified bands to create an RGB composite image, normalizes the pixel values, and visualizes the result.
+   
+Dependencies:
+
+•	spectral
+•	NumPy
+•	Matplotlib
+
+Usage: Modify the bip_path and hdr_path variables to point to your hyperspectral data files. Run the script to visualize individual spectral bands and the RGB composite.
+
+
