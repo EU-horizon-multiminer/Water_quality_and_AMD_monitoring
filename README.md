@@ -1,6 +1,6 @@
 # Multispectral Data Loader
 
-The file "Sequoia_data_loader.ipynb" serves as a loader code to import and open the multispectral files collected using the Parrot Sequoia multispectral camera.
+The file `Sequoia_data_loader.ipynb` serves as a loader code to import and open the multispectral files collected using the Parrot Sequoia multispectral camera.
 
 The camera captures data across 4 spectral bands: Green, Red, RedEdge, and NIR.
 
@@ -27,7 +27,7 @@ Usage: Adjust the tif_path variable to point to your multispectral image file an
 
 # PikaL Hyperspectral Data Loader
 
-The file `PikaL_data_loader` serves as a loader code to import and open the hyperspectral mosaic collected using the Resonon PikaL hyperspectral camera.
+The file `PikaL_data_loader.ipynb` serves as a loader code to import and open the hyperspectral mosaic collected using the Resonon PikaL hyperspectral camera.
 
 The PikaL camera captures data across 150 spectral bands within the spectral range of 380 - 1025 nm.
 
