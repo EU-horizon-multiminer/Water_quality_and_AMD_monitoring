@@ -1,4 +1,5 @@
-# Sequoia: Multispectral Data Loader
+# Drone MSI and HSI
+## Sequoia: Multispectral Data Loader
 
 The file `Sequoia_data_loader.ipynb` serves as a loader code to import and open the multispectral files collected using the Parrot Sequoia multispectral camera.
 
@@ -25,7 +26,7 @@ Dependencies:
 
 Usage: Adjust the tif_path variable to point to your multispectral image file and run the script to visualize individual bands and RGB composites.
 
-# PikaL: Hyperspectral Data Loader
+## PikaL: Hyperspectral Data Loader
 
 The file `PikaL_data_loader.ipynb` serves as a loader code to import and open the hyperspectral mosaic collected using the Resonon PikaL hyperspectral camera.
 
@@ -52,9 +53,9 @@ Dependencies:
 
 Usage: Modify the bip_path and hdr_path variables to point to your hyperspectral data files. Run the script to visualize individual spectral bands and the RGB composite.
 
-# STS-VNIR Spectrometer Preprocessing scripts
+## STS-VNIR Spectrometer Preprocessing scripts
 
-## STS-VNIR-Spectrometer: Raw Files Editing for Preprocessing
+### STS-VNIR-Spectrometer: Raw Files Editing for Preprocessing
 
 The `1_OceanOptics_priprava_txt.ipynb` automates the process of editing multiple text files directly downloaded from the STS-Spectrometer within a specified directory. The key features of the script include:
 
@@ -66,7 +67,7 @@ Dependencies: This script relies on the built-in os library.
 
 Usage: Set the folder variable to the path of the directory containing your text files. Run the script to edit all .txt files by removing the specified lines.
 
-## STS-VNIR-Spectrometer: Processing and Visualization
+### STS-VNIR-Spectrometer: Processing and Visualization
 
 The `2_OceanOptics_reflectance4.ipynb` processes and visualizes spectral data from text files. It performs several key operations:
 
@@ -84,7 +85,7 @@ Dependencies:
 
 Usage: Set the sample_data_folder, reference_file, and dark_file variables to the appropriate paths. Run the script to process the spectral data and visualize the results.
 
-## STS-VNIR-Spectrometer: Spectral Data Analysis
+### STS-VNIR-Spectrometer: Spectral Data Analysis
 
 The `3_OceanOptics_filter.ipynb` analyzes spectral data from text files, calculates NDVI (Normalized Difference Vegetation Index), and generates visualizations. Key functionalities include:
 
