@@ -105,7 +105,6 @@ Dependencies:
 
 Usage: Set the folder_path variable to the path containing your spectral data files. Run the script to perform analysis and visualize results.
 
-# Satelite MSI and HSI
-
-
+# Satelite MSI
+## PlanetScope: Multispectral Data Loader
 
