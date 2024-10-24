@@ -107,17 +107,9 @@ Usage: Set the folder_path variable to the path containing your spectral data fi
 # Satelite MSI
 ## PlanetScope: Multispectral Data Loader
 
-The file `PlanetScope_data_loader.ipynb` serves as a loader code to import and open multispectral files collected using PlanetScope satellites.
+The file `PlanetScope_data_loader.ipynb` serves as a loader code to import and open multispectral files collected using PlanetScope satellites. The PlanetScope data was directly downloaded from the https://www.planet.com/explorer/
 
 The data captures information across 8 spectral bands.
-
-All preprocessing of the data was done using Agisoft Metashape Professional. The preprocessing steps include:
-
-- Building the sparse cloud
-- Building the dense cloud
-- Generating the mesh
-- Creating the DEM (Digital Elevation Model)
-- Producing the multispectral orthophotomosaic
 
 The script performs the following tasks:
 
