@@ -119,9 +119,9 @@ The script performs the following tasks:
 
 Dependencies:
 
-- GDAL
-- NumPy
-- Matplotlib
+• GDAL
+• NumPy
+• Matplotlib
 
 Usage: Adjust the `tif_path` variable to point to your multispectral image file and run the script to visualize individual bands and RGB composites.
 
