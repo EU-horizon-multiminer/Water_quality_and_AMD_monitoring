@@ -20,8 +20,7 @@ The script performs the following tasks:
 2.	**Band Selection**: Selects a specific spectral band for visualization, normalizes the data to the range [0, 1], and visualizes it using Matplotlib.
 3.	**RGB Composite Creatio**n: Extracts and normalizes the blue, green, and red bands to create an RGB composite image, which is also visualized.
 
-## Dependencies:
-
+Dependencies:
 •	GDAL
 •	NumPy
 •	Matplotlib
@@ -47,8 +46,7 @@ The script includes the following functionalities:
 3.	**Band Visualization**: Selects and visualizes a specific spectral band, displaying it in grayscale using Matplotlib.
 4.	**RGB Composite Creation**: Extracts three specified bands to create an RGB composite image, normalizes the pixel values, and visualizes the result.
    
-## Dependencies:
-
+Dependencies:
 •	spectral
 •	NumPy
 •	Matplotlib
@@ -69,17 +67,12 @@ The script performs the following tasks:
 2. **Band Selection**: Selects a specific spectral band for visualization, normalizes the data to the range [0, 1], and visualizes it using Matplotlib.
 3. **RGB Composite Creation**: Extracts and normalizes the blue, green, and red bands to create an RGB composite image, which is also visualized.
 
-## Dependencies:
-
+Dependencies:
 • GDAL
 • NumPy
 • Matplotlib
 
 Usage: Adjust the `tif_path` variable to point to your multispectral image file and run the script to visualize individual bands and RGB composites.
-
-
-
-
 
 # Spectral Data Processor
 
@@ -107,8 +100,7 @@ The GUI application for bulk processing, cleaning, analyzing, and exporting spec
 * **Tab 5: Built-in Documentation**
   * In-app reference for all mathematical formulas and algorithms used by the software.
 
-## Dependencies:
-
+Dependencies:
 • SciPy
 • NumPy
 • Matplotlib
@@ -117,7 +109,7 @@ The GUI application for bulk processing, cleaning, analyzing, and exporting spec
 
 This guide explains the standard workflow for processing a batch of raw spectral measurements.
 
-## Input Data Format:
+Input Data Format:
 
 The application processes spectral data in plain text format (.txt).
 Each file should contain two whitespace/tab-separated columns:
@@ -163,10 +155,6 @@ Review your final aggregated data and export it for publication or further GIS a
 ## Mathematical Reference
 If you ever need to check how a value (like SAM or Reflectance) is calculated, navigate to **Tab 5: Formula Documentation** for a full breakdown directly inside the app.
 
-
-
-
-
 # PLSR Spectroscopy Analysis Tool
 
 The GUI application for performing Partial Least Squares Regression (PLSR) on spectroscopic data. Built with Python, Tkinter, Scikit-Learn, and Matplotlib.
@@ -187,8 +175,7 @@ The GUI application for performing Partial Least Squares Regression (PLSR) on sp
     * **Tab 7: Component Optimization**: RMSECV vs. Number of Components plot to prevent overfitting.
 * **Interactivity**: Hover cursors (`mplcursors`), dynamic zooming, legend editor and an export settings dialog for figure saving.
 
-## Dependencies:
-
+Dependencies:
 • SciPy
 • SciKit-Learn
 • NumPy
@@ -201,7 +188,7 @@ The GUI application for performing Partial Least Squares Regression (PLSR) on sp
 
 This guide will walk you through the basic workflow, from loading your data to exporting your results.
 
-## Input Data Format:
+Input Data Format:
 
 The application expects an Excel file (.xlsx) structured as a standard data matrix:
 Rows: Individual samples/observations.
