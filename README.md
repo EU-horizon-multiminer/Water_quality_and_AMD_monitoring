@@ -76,7 +76,7 @@ Usage: Adjust the `tif_path` variable to point to your multispectral image file 
 
 # Spectral Data Processor
 
-The GUI application for bulk processing, cleaning, analyzing, and exporting spectroscopic data. Built with Python, Tkinter, Matplotlib, and SciPy.
+The GUI application (`SpectralPreprocesser.ipynb`) for bulk processing, cleaning, analyzing, and exporting spectroscopic data. Built with Python, Tkinter, Matplotlib, and SciPy.
 
 **Note on Environment:** This tool features a full desktop GUI. While it is fully compatible with **Jupyter Notebook**, it will open as a separate, standalone desktop window rather than rendering inline within the notebook cells.
 
@@ -157,7 +157,7 @@ If you ever need to check how a value (like SAM or Reflectance) is calculated, n
 
 # PLSR Spectroscopy Analysis Tool
 
-The GUI application for performing Partial Least Squares Regression (PLSR) on spectroscopic data. Built with Python, Tkinter, Scikit-Learn, and Matplotlib.
+The GUI application (`UniSpectra.ipynb`) for performing Partial Least Squares Regression (PLSR) on spectroscopic data. Built with Python, Tkinter, Scikit-Learn, and Matplotlib.
 
 **Note on Environment:** This tool features a full desktop GUI. While it is designed to be executed from a **Jupyter Notebook**, it will open as a separate, standalone desktop window rather than rendering inline within the notebook cells.
 
