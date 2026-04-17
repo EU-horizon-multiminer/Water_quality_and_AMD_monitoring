@@ -240,8 +240,8 @@ If you spot an outlier in the graphs:
 
 ## Author
 
-**Martin Kýhos**
-Czech Geological Survey
+**Martin Kýhos**.
+Czech Geological Survey.
 Contact: martin.kyhos@geology.cz
 
 ## Acknowledgment
