@@ -235,3 +235,19 @@ If you spot an outlier in the graphs:
 ## 6. Exporting Results
 * **Copy Data to Excel:** In Tab 1, click **Copy Statistics to Clipboard**. You can now directly paste the formatted table into Excel.
 * **Save High-Quality Graphs:** On any graph tab, click the **Save (Disk icon)** in the toolbar. A dialog will appear allowing you to adjust the export DPI (resolution), font sizes, and line widths with a live preview before saving it as a PNG, PDF, or SVG.
+
+---
+
+## Author
+
+**Martin Kýhos**
+Czech Geological Survey
+Contact: martin.kyhos@geology.cz
+
+## Acknowledgment
+
+The presented code was conducted under the support of the EC grant MultiMiner. The MultiMiner project is funded by the European Union’s Horizon Europe research and innovation actions programme under Grant Agreement No. 10109137474.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
